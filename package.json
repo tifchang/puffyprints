@@ -1,0 +1,38 @@
+{
+  "name": "puffy-prints",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost --port 5178 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host localhost --port 5178 --strictPort",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/caveat": "^6.0.0",
+    "@fontsource-variable/gabarito": "^6.0.0",
+    "@fontsource/bangers": "^6.0.0",
+    "@fontsource/pacifico": "^6.0.0",
+    "@fontsource/shrikhand": "^6.0.0",
+    "@jsquash/jpeg": "^1.6.0",
+    "@noble/ciphers": "^2.5.0",
+    "fflate": "^0.8.4",
+    "konva": "^10.14.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-konva": "^19.3.2",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/w3c-web-serial": "^1.0.9",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
